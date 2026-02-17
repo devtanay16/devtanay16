@@ -48,5 +48,5 @@ Tech used: Django, PostgreSQL, Next.js
 
 ## 📫 Let's Work Together
 
-📧 your-email@gmail.com  
+📧 srivastavatanay.2005@gmail.com  
 🌍 Available for freelance projects
