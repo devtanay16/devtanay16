@@ -1,16 +1,52 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Tanay Srivastava</h1>
+<h3 align="center">Freelance Full-Stack Developer | Django & Next.js Specialist</h3>
 
-<!--
-**devtanay16/devtanay16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build scalable, secure, and production-ready web applications 
+for startups, businesses, and individuals.
+
+With strong expertise in Django, PostgreSQL, and Next.js, 
+I focus on clean architecture, performance, and maintainable code.
+
+---
+
+## 💼 What I Can Do For You
+
+- Full-Stack Web Application Development
+- REST API Development (Django REST Framework)
+- Custom Business Websites
+- Database Design & Optimization (PostgreSQL)
+- Performance Optimization & Bug Fixing
+- Deployment & Production Setup
+
+---
+
+## 🛠 Tech Stack
+
+### Backend
+Django | Django REST Framework | PostgreSQL
+
+### Frontend
+Next.js | React.js | JavaScript | HTML | CSS
+
+### Tools
+Git | GitHub | REST APIs | Linux | Deployment (Vercel/VPS)
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 Your Project Name
+Short 2-3 line description.
+Tech used: Django, PostgreSQL, Next.js  
+🔗 Live Demo | 🔗 Repository
+
+---
+
+## 📫 Let's Work Together
+
+📧 your-email@gmail.com  
+🌍 Available for freelance projects
