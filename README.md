@@ -37,15 +37,6 @@ Git | GitHub | REST APIs | Linux | Deployment (Vercel/VPS)
 
 ---
 
-## 📌 Featured Projects
-
-### 🔹 Your Project Name
-Short 2-3 line description.
-Tech used: Django, PostgreSQL, Next.js  
-🔗 Live Demo | 🔗 Repository
-
----
-
 ## 📫 Let's Work Together
 
 📧 srivastavatanay.2005@gmail.com  
